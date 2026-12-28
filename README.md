@@ -7,7 +7,7 @@
 Entry for the "The Song on Repeat in Your Headphones the Longest" bounty.
 Writes one line to `/output/entry.txt`.
 
-> Sufjan Stevens’ “Chicago” stays on repeat for its outro, where “I made a lot of mistakes” keeps rising over warm voices and banjo, and I replay it on the drive home after any bad night shift.
+> Sufjan Stevens’ “Chicago” owns my replay button at the 4:06 outro, where “I made a lot of mistakes” stacks over choir and banjo, looped on the 40-minute drive home after a night shift gone wrong.
 
 ## Run it
 

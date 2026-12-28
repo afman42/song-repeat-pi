@@ -3,9 +3,9 @@
 from pathlib import Path
 
 LINE = (
-    "Sufjan Stevens\u2019 \u201cChicago\u201d stays on repeat for its outro, where "
-    "\u201cI made a lot of mistakes\u201d keeps rising over warm voices and banjo, "
-    "and I replay it on the drive home after any bad night shift."
+    "Sufjan Stevens\u2019 \u201cChicago\u201d owns my replay button at the 4:06 outro, "
+    "where \u201cI made a lot of mistakes\u201d stacks over choir and banjo, looped "
+    "on the 40-minute drive home after a night shift gone wrong."
 )
 
 OUTPUT_DIR = Path("/output")
